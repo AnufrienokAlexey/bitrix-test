@@ -1,0 +1,1 @@
+<? namespace Bitrix\Main\Security\W\Rules\Results; class ModifyResult extends RuleResult{ protected $_608436850; public function __construct($_608436850){ $this->_608436850= $_608436850;}  public function getCleanValue(): mixed{ return $this->_608436850;}}?>

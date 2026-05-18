@@ -1,0 +1,1 @@
+<? namespace Bitrix\Main\Security\W\Rules; abstract class PregRule extends Rule{ protected $_1132194246; public function __construct($_221840662, $_1641542155, $_1500871536, $_880793111, $_1937997103, $_1132194246){ parent::__construct($_221840662, $_1641542155, $_1500871536, $_880793111, $_1937997103); $this->_1132194246= $_1132194246;}}?>
